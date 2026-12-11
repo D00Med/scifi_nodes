@@ -244,3 +244,13 @@ scifi_nodes:stripes2
 scifi_nodes:slope_blight2
 scifi_nodes:monitorwall
 scifi_nodes:doomwall2
+scifi_nodes:Doom_hatch_closed
+scifi_nodes:Doom_hatch_opened
+scifi_nodes:black_hatch_closed
+scifi_nodes:black_hatch_opened
+scifi_nodes:white_hatch_closed
+scifi_nodes:white_hatch_opened
+scifi_nodes:green_hatch_closed
+scifi_nodes:green_hatch_opened
+scifi_nodes:blue_hatch_closed
+scifi_nodes:blue_hatch_opened

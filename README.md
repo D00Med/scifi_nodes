@@ -52,6 +52,9 @@ CC0
 * scifi_nodes_ambience_vent.ogg https://freesound.org/people/kentspublicdomain/sounds/324665/
 * scifi_nodes_ambience_engine.ogg https://freesound.org/people/firestorm185/sounds/423221/
 
+CC BY-SA 3.0
+* scifi_nodes_hatch_*.png: derived from the scifi_nodes door textures by D00Med
+
 
 # Contributors:
 

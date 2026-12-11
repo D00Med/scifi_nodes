@@ -26,6 +26,7 @@ dofile(MP.."/models.lua")
 dofile(MP.."/nodes.lua")
 dofile(MP.."/access_card.lua")
 dofile(MP.."/doors.lua")
+dofile(MP.."/hatch.lua")
 dofile(MP.."/switch.lua")
 dofile(MP.."/protected_switch.lua")
 dofile(MP.."/nodeboxes.lua")
@@ -49,4 +50,5 @@ end
 if core.get_modpath("mtt") and mtt.enabled then
 	dofile(MP .. "/mtt.lua")
 	dofile(MP .. "/access_card.spec.lua")
+	dofile(MP .. "/hatch.spec.lua")
 end
